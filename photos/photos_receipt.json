@@ -1,50 +1,51 @@
 {
- "slug": "ellies-quality-general",
- "biz": "Ellie's Quality General",
- "detail_name": "Ellie's Quality General",
- "matched_name": "Ellie's Quality General",
- "matched_addr": "1919 Maybank Hwy, Charleston, SC 29412",
- "fid": "0x88fe793203787cc7:0x5195d07bf9765226",
- "source": "instagram-post-grid \u2014 own IG covers (@elliesqualitygeneral, anonymous render 2026-12-10); GBP listing photos_available=0, pre-open shop",
- "harvested": "2026-12-10T21:55:00-08:00",
- "count": 4,
- "photos_available_on_listing": 0,
- "photos": [
-  {
-   "file": "ellies-quality-general-1.jpg",
-   "url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/883558714_17908931562664585_8299803116370891753_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=bBcnWL3cbiIQ7kNvwHybJo2&_nc_oc=AdpA68yMNIsUQN78EcMidy7UWrOPRF8KPET9irK_dfUvb7AWy5NIUxFoBqS7N80Qdxm8f4mv12HZhSp2T15PkHLl&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=zoMRX3phb0fXjP2kYMs0Aw&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQUw1iZeow3uC6tBMIPaQr1MfVpIaT66huH8DZPI5B894Q&oe=6B216E96",
-   "bytes": 33473,
-   "w": 360,
-   "h": 270,
-   "sha256": "6b81bb8fb5feae4612c48e4e0435cbaa58fa39dc879a340dc84c8cb6a27dc44e",
-   "alt": "Hanging banner at Ellie's Quality General: Good Neighbors, Good Food \u2014 Local Produce, Fine Wines, Neighborhood Market, Restaurant & Catering"
-  },
-  {
-   "file": "ellies-quality-general-2.jpg",
-   "url": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/899733400_17911298982664585_6043578003866790661_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=q-NuFKzpyaMQ7kNvwE4tmYC&_nc_oc=AdpgGflVQww05YpaqqtGuxe8fF0VrYAcONHjg0am2YazUYIoB3KUHKGP1ypQrJRzbJcOfEzK4bMI7UepMOM4_sEU&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_gid=zoMRX3phb0fXjP2kYMs0Aw&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXKjdni2HmXH5rWzLgx8vD_oqJ8BX9d_deRliUyajihQQ&oe=6B21651C",
-   "bytes": 58685,
-   "w": 512,
-   "h": 384,
-   "sha256": "9584211989801d28e2e4fec0225560d7410cd367b60f4e89ee57d6a2fece2782",
-   "alt": "Ellie's Quality General hiring poster \u2014 folk-art illustration of the two-story market building on Maybank Highway with the shop's squirrel logo"
-  },
-  {
-   "file": "ellies-quality-general-3.jpg",
-   "url": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/707826898_17876885970664585_7606994194142570870_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=kAA1IVfSVwsQ7kNvwF7wHU4&_nc_oc=Adp6wDi1voX6pHKx9mvmTM5fUQdz73hlTdxEgga2YQetFq97ufJnE_usSnnOa2y1ZrbGbM5MTJsXJnZlXgWaEKI2&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_gid=zoMRX3phb0fXjP2kYMs0Aw&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQWR9L19sJA03MIQPnWB9eLw2tEZwumTnQ1rVA2IgIZSWQ&oe=6B214458",
-   "bytes": 36222,
-   "w": 360,
-   "h": 270,
-   "sha256": "1b4425694184d5b8851b690115651dad353217145b44cfbb28458de65db4cf9d",
-   "alt": "The two-story James Island building under construction \u2014 title card for an Ellie's Quality General mini-movie"
-  },
-  {
-   "file": "ellies-quality-general-4.jpg",
-   "url": "https://scontent-sea5-1.cdninstagram.com/v/t51.71878-15/788705424_4877685912477658_6696985146573294604_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=vE37o3Fs5x4Q7kNvwGJ2r-f&_nc_oc=AdqW1klqD0uVuBBc12IpuNKMuQBxwB8ZhXYY_agLwcgnGlgsLzNATGX7TCuJv0mwKJKg46rkXCDH2-ocrLgWF5O4&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=zoMRX3phb0fXjP2kYMs0Aw&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQoVCAAAAA&oh=00_AQVtgUB5IH_Ak5oogzFBKUberz_eQ9PtKUCdj6J_az8fWA&oe=6B215447",
-   "bytes": 30116,
-   "w": 640,
-   "h": 480,
-   "sha256": "28a567264c144a5bf989970501824de2045413210c8dd5e4073a1a2e4cfa9012",
-   "alt": "Ellie's Quality General 'Bring the Party Home' card \u2014 the shop's squirrel logo over a Lowcountry marsh at dusk"
-  }
- ]
+  "slug": "ellies-quality-general",
+  "biz": "Ellie's Quality General",
+  "detail_name": "Ellie's Quality General",
+  "matched_name": "Ellie's Quality General",
+  "matched_addr": "1919 Maybank Hwy, Charleston, SC 29412",
+  "fid": "0x88fe793203787cc7:0x5195d07bf9765226",
+  "source": "instagram-post-grid \u2014 own IG covers (@elliesqualitygeneral, anonymous render 2026-12-10); GBP listing photos_available=0, pre-open shop",
+  "harvested": "2026-12-10T21:55:00-08:00",
+  "count": 4,
+  "photos_available_on_listing": 0,
+  "photos": [
+    {
+      "file": "ellies-quality-general-1.jpg",
+      "url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/883558714_17908931562664585_8299803116370891753_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=bBcnWL3cbiIQ7kNvwHybJo2&_nc_oc=AdpA68yMNIsUQN78EcMidy7UWrOPRF8KPET9irK_dfUvb7AWy5NIUxFoBqS7N80Qdxm8f4mv12HZhSp2T15PkHLl&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=zoMRX3phb0fXjP2kYMs0Aw&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQUw1iZeow3uC6tBMIPaQr1MfVpIaT66huH8DZPI5B894Q&oe=6B216E96",
+      "bytes": 33473,
+      "w": 360,
+      "h": 270,
+      "sha256": "6b81bb8fb5feae4612c48e4e0435cbaa58fa39dc879a340dc84c8cb6a27dc44e",
+      "alt": "Hanging banner at Ellie's Quality General: Good Neighbors, Good Food \u2014 Local Produce, Fine Wines, Neighborhood Market, Restaurant & Catering"
+    },
+    {
+      "file": "ellies-quality-general-2.jpg",
+      "url": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/899733400_17911298982664585_6043578003866790661_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=q-NuFKzpyaMQ7kNvwE4tmYC&_nc_oc=AdpgGflVQww05YpaqqtGuxe8fF0VrYAcONHjg0am2YazUYIoB3KUHKGP1ypQrJRzbJcOfEzK4bMI7UepMOM4_sEU&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_gid=zoMRX3phb0fXjP2kYMs0Aw&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXKjdni2HmXH5rWzLgx8vD_oqJ8BX9d_deRliUyajihQQ&oe=6B21651C",
+      "bytes": 48937,
+      "w": 512,
+      "h": 384,
+      "sha256": "41b0af6e648ab36a5148369d5786de858af519bf55321a6eb2a1f86d3e33ee82",
+      "alt": "Ellie's Quality General hiring poster \u2014 folk-art illustration of the two-story market building on Maybank Highway with the shop's squirrel logo",
+      "recrop": "2026-12-11 render-sweep: band y=88 re-crop keeps full We-re-Hiring headline (vision-verified)"
+    },
+    {
+      "file": "ellies-quality-general-3.jpg",
+      "url": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/707826898_17876885970664585_7606994194142570870_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=kAA1IVfSVwsQ7kNvwF7wHU4&_nc_oc=Adp6wDi1voX6pHKx9mvmTM5fUQdz73hlTdxEgga2YQetFq97ufJnE_usSnnOa2y1ZrbGbM5MTJsXJnZlXgWaEKI2&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_gid=zoMRX3phb0fXjP2kYMs0Aw&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQWR9L19sJA03MIQPnWB9eLw2tEZwumTnQ1rVA2IgIZSWQ&oe=6B214458",
+      "bytes": 36222,
+      "w": 360,
+      "h": 270,
+      "sha256": "1b4425694184d5b8851b690115651dad353217145b44cfbb28458de65db4cf9d",
+      "alt": "The two-story James Island building under construction \u2014 title card for an Ellie's Quality General mini-movie"
+    },
+    {
+      "file": "ellies-quality-general-4.jpg",
+      "url": "https://scontent-sea5-1.cdninstagram.com/v/t51.71878-15/788705424_4877685912477658_6696985146573294604_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=vE37o3Fs5x4Q7kNvwGJ2r-f&_nc_oc=AdqW1klqD0uVuBBc12IpuNKMuQBxwB8ZhXYY_agLwcgnGlgsLzNATGX7TCuJv0mwKJKg46rkXCDH2-ocrLgWF5O4&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=zoMRX3phb0fXjP2kYMs0Aw&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQoVCAAAAA&oh=00_AQVtgUB5IH_Ak5oogzFBKUberz_eQ9PtKUCdj6J_az8fWA&oe=6B215447",
+      "bytes": 30116,
+      "w": 640,
+      "h": 480,
+      "sha256": "28a567264c144a5bf989970501824de2045413210c8dd5e4073a1a2e4cfa9012",
+      "alt": "Ellie's Quality General 'Bring the Party Home' card \u2014 the shop's squirrel logo over a Lowcountry marsh at dusk"
+    }
+  ]
 }
